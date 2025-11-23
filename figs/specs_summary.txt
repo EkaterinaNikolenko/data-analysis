@@ -1,0 +1,3 @@
+FIR Hamming: ripple_db = 1.099660, stop_min_db = -136.015736
+FIR Kaiser:  ripple_db = 1.072739, stop_min_db = -145.999800
+IIR Butterworth: ripple_db = 3.010300, stop_min_db = -240.000000
